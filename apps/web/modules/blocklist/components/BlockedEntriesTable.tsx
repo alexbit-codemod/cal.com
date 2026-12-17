@@ -144,7 +144,7 @@ export function BlockedEntriesTable<T extends BlocklistEntry>({
         paginationMode="standard"
         EmptyView={
           <EmptyScreen
-            customIcon={<img className="mb-6" src="/slash-icon-cards.svg" />}
+            customIcon={<img alt="" className="mb-6" src="/slash-icon-cards.svg" />}
             headline={
               searchTerm
                 ? t("no_result_found_for", { searchTerm })
