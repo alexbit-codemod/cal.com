@@ -28,8 +28,8 @@
    <a href="https://github.com/calcom/cal.diy/stargazers"><img src="https://img.shields.io/github/stars/calcom/cal.diy" alt="Github Stars"></a>
    <a href="https://github.com/calcom/cal.diy/pulse"><img src="https://img.shields.io/github/commit-activity/m/calcom/cal.diy" alt="Commits-per-month"></a>
    <a href="https://hub.docker.com/r/calcom/cal.diy"><img src="https://img.shields.io/docker/pulls/calcom/cal.diy" alt="Docker Pulls"></a>
-   <a href="https://github.com/calcom/cal.diy/issues?q=is:issue+is:open+label:%22%F0%9F%99%8B%F0%9F%8F%BB%E2%80%8D%E2%99%82%EF%B8%8Fhelp+wanted%22"><img src="https://img.shields.io/badge/Help%20Wanted-Contribute-blue"></a>
-   <a href="https://contributor-covenant.org/version/1/4/code-of-conduct/"><img src="https://img.shields.io/badge/Contributor%20Covenant-1.4-purple" /></a>
+   <a href="https://github.com/calcom/cal.diy/issues?q=is:issue+is:open+label:%22%F0%9F%99%8B%F0%9F%8F%BB%E2%80%8D%E2%99%82%EF%B8%8Fhelp+wanted%22"><img alt="Help Wanted: Contribute" src="https://img.shields.io/badge/Help%20Wanted-Contribute-blue"></a>
+   <a href="https://contributor-covenant.org/version/1/4/code-of-conduct/"><img alt="Contributor Covenant 1.4" src="https://img.shields.io/badge/Contributor%20Covenant-1.4-purple" /></a>
 </p>
 
 <!-- ABOUT THE PROJECT -->
@@ -815,7 +815,7 @@ We have a list of [help wanted](https://github.com/calcom/cal.diy/issues?q=is:is
 ### Contributors
 
 <a href="https://github.com/calcom/cal.diy/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=calcom/cal.diy" />
+  <img alt="Cal.diy contributors" src="https://contrib.rocks/image?repo=calcom/cal.diy" />
 </a>
 
 <!-- TRANSLATIONS -->

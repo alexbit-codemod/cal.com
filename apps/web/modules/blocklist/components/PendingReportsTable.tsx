@@ -96,7 +96,7 @@ export function PendingReportsTable<T extends GroupedBookingReport>({
         paginationMode="standard"
         EmptyView={
           <EmptyScreen
-            customIcon={<img className="mb-6" src="/slash-icon-cards.svg" />}
+            customIcon={<img alt="" className="mb-6" src="/slash-icon-cards.svg" />}
             headline={t("no_pending_reports")}
             className="bg-muted mb-16"
             iconWrapperClassName="bg-default"
